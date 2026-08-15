@@ -1,3 +1,5 @@
+
+
 # jsValidation
 This is a javascript easy form validation.
 ### I want to develop a big library for javascript form validation. 
@@ -10,7 +12,7 @@ var validate = new App.Forms.Validate();
 3. to add rule (and field) use method "addRule"
 validate.addRule('email', {
 rule: 'require',
-message: 'This field is require'
+message: 'This field is required'
 });
 
 4. before submit form use:
